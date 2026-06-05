@@ -1,0 +1,147 @@
+@font-face {
+  font-family: 'Poppins';
+  src: url('./fonts/Poppins-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Poppins-Bold';
+  src: url('./fonts/Poppins-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Poppins-Italic';
+  src: url('./fonts/Poppins-Italic.ttf') format('truetype');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background-color: #e1e8f0;
+  font-family: 'Poppins', sans-serif;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  padding-bottom: 1.5rem;
+}
+
+.quote-container {
+  background-color: #f8f9fb;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.quote {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.quote svg {
+  width: 40px;
+  height: 40px;
+  fill: #f8f9fb;
+}
+
+.quote-text {
+  font-size: 1.4rem;
+  color: #1a1919;
+  font-family: 'Poppins-Italic';
+  font-style: italic;
+  font-weight: 600;
+}
+
+.author {
+  font-size: 1rem;
+  color: #909cac;
+  text-align: right;
+  font-weight: 600;
+}
+
+.action-btns {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.action-btns button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+  font-family: 'Poppins';
+}
+
+.copy-btn {
+  background-color: #f8f9fb;
+  color: #0e162b;
+}
+
+.new-quote-btn {
+  background-color: #0e162b;
+  color: #f8f9fb;
+}
+
+.copy-btn:hover {
+  background-color: #e1e8f0;
+}
+
+.new-quote-btn:hover {
+  background-color: #191731;
+}
+
+@media (max-width: 805px) {
+  .action-btns {
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .action-btns button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .quote-container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 570px) {
+  .quote-container {
+    width: 400px;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 450px) {
+  .quote-container {
+    width: 300px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}

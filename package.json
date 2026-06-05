@@ -1,0 +1,14 @@
+{
+  "name": "random-quote-generator",
+  "version": "1.0.0",
+  "description": "A random quote generator",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "author": "Njoku Chioma",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
